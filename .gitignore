@@ -1,0 +1,11 @@
+# 构建与运行产物（不入库，尤其严禁提交小米专有 jar 与用户票据）
+lib/
+build/
+run/
+jdk17/
+dist/
+__pycache__/
+*.pyc
+*.so
+*.dll
+*.part
